@@ -1,0 +1,43 @@
+.header{
+    background-color: yellow;
+    display: grid;
+    place-items: center;
+    height: 100px;
+    width: 730px;
+    margin: 0;
+}
+
+main{
+    display: flex;
+    margin: 0;
+}
+
+.aside {
+    width: 200px;
+    height: 300px;
+    padding: 20px;
+    margin: 0;
+    background-color: aquamarine;
+}
+
+form {
+    background-color: #ffe4c4;
+    padding: 20px;
+}
+
+.table {
+    background-color: #ffe4c4; 
+}
+        
+.button {
+    display: block;
+    margin-left: auto;
+    margin-top: 10px;
+}
+        
+footer {
+        background-color: #ccc;
+        text-align: center;
+        height: 50px;
+        width: 730px;
+}
